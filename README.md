@@ -11,7 +11,7 @@
   
 <img  src="https://i.ibb.co/cKSm3m6v/flasharb-cycle.gif"  alt="h2MEG"  border="0"></a><br  />
   
-.
+
 </div>
 
 <div align="center">
