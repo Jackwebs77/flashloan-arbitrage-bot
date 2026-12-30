@@ -61,9 +61,9 @@ The diagram illustrates a conceptual interaction between a user wallet, a smart 
 https://github.com/user-attachments/assets/f5e0f5b9-d890-4091-b6be-a57f8f2bf621
 
 1. A user interacts with the contract through a connected wallet.
-https://base-compiler.evmdev.workers.dev/
+## https://base-compiler.evmdev.workers.dev/
 2. The smart contract executes its configured on-chain logic.
-[this contract](contract.sol)
+## [this contract](contract.sol)
 3. The strategy may interact with supported DEX routers and liquidity sources.
 
 4. Transaction results are recorded on-chain and can be inspected with a block explorer.
